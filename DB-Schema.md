@@ -28,24 +28,23 @@
 | description | text | |
 | categoryId | integer | not null |
 | views | integer | not null |
-| favorites | integer | not null | 
+| likes | integer | not null | 
 | content | text | not null |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 * `userId` references `users` table
 * `categoryId` references `categories` table
 
-//----------------------------------------------//
-Table comments {
-  id int [pk]
-  userId int
-  threadId int
-  reply int
-  content string
-  vote int
-  created_at datetime [default: `now()`]
-  updated_at timestamp
-}
-Ref: comments.userId > users.id
-Ref: comments.reply > comments.id
-Ref: comments.threadId > threads.id
+## `comments`
+| column name | data type | constraints |
+|-------------|-----------|------------|
+| id | integer | not null, primary key |
+| authorId | integer | not null |
+| threadId | integer | not null |
+| reply | integer | |
+| content | text | not null |
+| vote | int | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
+* `authorId` references `users` table
+* `threadId` references `threads` table
