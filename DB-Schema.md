@@ -1,34 +1,40 @@
-Table users {
-  id int [pk, increment] // auto-increment
-  username varchar
-  email varchar
-  hashedpassword varchar
-  created_at timestamp
-  updated_at timestamp
-}
 
-Table categories {
-  id int [pk]
-  name varchar
-  description text
-  image string
-  created_at datetime [default: `now()`]
-  updated_at timestamp
- }
-//----------------------------------------------//
-Table threads {
-  id int [pk]
-  authorId int
-  name string [not null]
-  age int [not null]
-  category_id int [not null]
-  views int
-  status string [not null]
-  created_at datetime [default: `now()`]
-  updated_at timestamp 
-}
-Ref: threads.authorId > users.id
-Ref: threads.category_id > categories.id
+## `users`
+| column name | data type | constraints |
+|-------------|-----------|------------|
+| id | integer | not null, primary key |
+| username | varchar | not null |
+| email | varchar | not null, unique |
+| hashedPassword | varchar | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
+
+
+## `categories` 
+| column name | data type | constraints|
+| id | integer | not null, primary key |
+| name| varchar | not null |
+| description | text | not null |
+| image | varchar | |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
+
+## `threads`
+| column name | data type | constraints|
+|-------------|-----------|------------|
+| id | integer | not null, primary key |
+| userId | integer | not null |
+| title | varchar | not null |
+| description | text | |
+| categoryId | integer | not null |
+| views | integer | not null |
+| favorites | integer | not null | 
+| content | text | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
+* `userId` references `users` table
+* `categoryId` references `categories` table
+
 //----------------------------------------------//
 Table comments {
   id int [pk]
