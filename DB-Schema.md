@@ -14,8 +14,9 @@
 
 ## `categories` 
 | column name | data type | constraints|
-| id | integer | not null | primary key |
-| name| varchar | not null |
+|-------------|-----------|------------|
+| id | integer | not null, primary key |
+| name | varchar | not null |
 | description | text | not null |
 | image | varchar | |
 | createdAt | timestamp | not null |
