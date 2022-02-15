@@ -1,3 +1,5 @@
+[DB Diagram](https://dbdiagram.io/d/620bc835485e433543b74c0c)
+
 
 ## `users`
 | column name | data type | constraints |
