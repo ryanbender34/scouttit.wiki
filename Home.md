@@ -6,4 +6,4 @@ Welcome to the capstone-reddit wiki!
 
 [User Stories](https://github.com/ryanbender34/scouttit/wiki/User-Stories)
 
-[Api Documentation]
+[Api Documentation](https://github.com/ryanbender34/scouttit/wiki/API-Routes)
