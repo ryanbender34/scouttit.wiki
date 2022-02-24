@@ -2,9 +2,9 @@ Auth/Users
 Users can login, signup or log in as a demo user.
 
 * `GET /signup`
-* `POST /signup
-* `GET /login
-* `POST /login
+* `POST /signup`
+* `GET /login`
+* `POST /login`
 
 Threads
 Authenticated users can view, create, edit, and delete a place.
