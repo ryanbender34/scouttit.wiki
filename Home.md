@@ -4,6 +4,6 @@ Welcome to the capstone-reddit wiki!
 
 [Database Schema]
 
-[User Stories]
+[User Stories](https://github.com/ryanbender34/scouttit/wiki/User-Stories)
 
-[Api Documentation](https://www.linkedin.com/in/ryan-bender-0b5b16127/)
+[Api Documentation]
